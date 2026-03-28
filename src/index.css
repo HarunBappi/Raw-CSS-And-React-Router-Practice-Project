@@ -103,7 +103,12 @@ a {
 .styles-button:hover{
      background: linear-gradient(90deg, #7004e2, #053d9d);
 }
+.bg-notFound{
+    background-image: url('../src/assets/404-error-page-not-found-vector-plug-graphic-background-T6KGFE.jpg');
+    background-size: cover;
+    background-position: center;
 
+}
 /* 
 For Tailwind CSS
 
@@ -112,6 +117,30 @@ For Tailwind CSS
       <img
         src={lodingImage}
         alt="loading"
-        className="w-10 h-10 animate-spin"
+        className="w-10 h-10 animate-spin"/>
+
+Styles Button 
+
+<button class="relative overflow-hidden px-6 py-3 font-bold text-white rounded-lg bg-gradient-to-r from-purple-500 to-pink-500 transition-all duration-300 group">
+  Click Me
+  <span class="absolute top-0 left-[-100%] w-full h-full bg-white/20 transform -skew-x-12 animate-slide-slow transition-opacity duration-300 group-hover:opacity-0 group-hover:bg-gradient-to-r group-hover:from-blue-500 group-hover:to-indigo-500"></span>
+</button>
+
+module.exports = {
+  theme: {
+    extend: {
+      keyframes: {
+        slide: {
+          '0%': { left: '-100%' },
+          '50%': { left: '100%' },
+          '100%': { left: '-100%' },
+        },
+      },
+      animation: {
+        'slide-slow': 'slide 3s linear infinite 0.5s', // includes delay
+      },
+    },
+  },
+}
 
 */

@@ -3,7 +3,6 @@ import VipUser from './VipUser';
 
 const VipUsers = ({vipUsersPromise}) => {
     const vipUsers = use(vipUsersPromise)
-    console.log(vipUsers)
     return (
         <div>
             <h2>Vip Users {vipUsers.length}</h2>
