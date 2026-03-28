@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+a {
+  text-decoration: none;
+  color: black;
+  margin-right: 15px;
+}
+.text-color {
+  color: blue;
+  font-family: bold;
+  text-transform: uppercase;
+  text-decoration: underline;
+}
+.content {
+  height: fit-content;
+  width: 900px;
+  margin: 0 auto;
+  border: 1px solid green;
+}
+.flex {
+  display: flex;
+  gap: 25px;
+}
+.user{
+    display: grid;
+    grid-template-columns: repeat( 3, 1fr);
+    gap: 10px;
+    padding: 5px;
+}
+.user-box{
+    border: 1px solid tan;
+    padding: 5px;
+}
+.header-footer {
+  background-color: rgb(242, 233, 219);
+  padding: 25px;
+  text-align: center;
+}
+
+.spinner-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+}
+.spinner {
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 
+For Tailwind CSS
+
+# Spinner 
+<span className="flex justify-center items-center h-40">
+      <img
+        src={lodingImage}
+        alt="loading"
+        className="w-10 h-10 animate-spin"
+
+*/
