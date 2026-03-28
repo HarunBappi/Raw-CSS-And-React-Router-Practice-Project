@@ -15,7 +15,7 @@ a {
 }
 .content {
   height: fit-content;
-  width: 900px;
+  width: 980px;
   margin: 0 auto;
   border: 1px solid green;
 }
@@ -23,15 +23,16 @@ a {
   display: flex;
   gap: 25px;
 }
-.user{
-    display: grid;
-    grid-template-columns: repeat( 3, 1fr);
-    gap: 10px;
-    padding: 5px;
+.user {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 5px;
 }
-.user-box{
-    border: 1px solid tan;
-    padding: 5px;
+.user-box {
+  border: 1px solid tan;
+  padding: 5px;
+  padding-bottom: 10px;
 }
 .header-footer {
   background-color: rgb(242, 233, 219);
@@ -58,6 +59,49 @@ a {
   to {
     transform: rotate(360deg);
   }
+}
+/* Button CSS */
+.styles-button {
+  position: relative;
+  display: inline-block;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  border: none;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  overflow: hidden;
+  cursor: pointer;
+  padding: 12px 30px;
+}
+.styles-button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 30%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: skewX(-20deg);
+  animation: slide 2s linear infinite;
+  animation-delay: 0.5s;
+}
+
+@keyframes slide {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.styles-button:hover::before{
+    opacity: 0;
+    animation-play-state: paused ;
+}
+
+.styles-button:hover{
+     background: linear-gradient(90deg, #7004e2, #053d9d);
 }
 
 /* 
